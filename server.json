@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.aego/aedis",
+  "title": "Aedis engineering checks",
+  "description": "Structural and energy checks (Eurocodes, national rules) with clause-cited audit trails; DRAFTs.",
+  "version": "0.1.1",
+  "websiteUrl": "https://mcp.aego.ai/docs",
+  "repository": {
+    "url": "https://github.com/Alter-Ego-Eng/aedis-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.aego.ai/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://mcp.aego.ai/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ]
+}

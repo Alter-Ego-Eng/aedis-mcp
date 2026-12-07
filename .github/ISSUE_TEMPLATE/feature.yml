@@ -1,0 +1,16 @@
+name: New check, code or country
+description: Ask for a check, a design code or a country Aedis does not cover yet.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What do you need to check?
+      description: Element, material, code and clause, country.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Public source
+      description: Where the method is published (code, guide, worked example), if you know.

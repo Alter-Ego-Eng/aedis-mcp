@@ -1,0 +1,34 @@
+name: Wrong result or error
+description: A tool gave a wrong value, a wrong clause, or an error.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Issues are public: do not post confidential project data."
+  - type: input
+    id: tool
+    attributes:
+      label: Tool
+      placeholder: e.g. steel_member_check
+    validations:
+      required: true
+  - type: textarea
+    id: inputs
+    attributes:
+      label: Inputs
+      description: The values you gave (or the request your assistant sent).
+    validations:
+      required: true
+  - type: textarea
+    id: got
+    attributes:
+      label: What Aedis returned
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected, and the source
+      description: Hand calculation, code clause, published example.
+    validations:
+      required: true
